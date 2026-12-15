@@ -2,7 +2,8 @@
 .mini-map{position:relative;width:min(100%,560px);margin:1.25rem 0 1rem;overflow:hidden;border:1px solid color-mix(in srgb,var(--ink),transparent 78%);border-radius:14px;background:#e9eee4;box-shadow:0 10px 28px rgba(20,22,18,.1)}
 .mini-map__frame{display:block;width:100%;height:clamp(190px,27vw,250px);border:0;background:#e9eee4}
 .mini-map figcaption{padding:.65rem .8rem;background:var(--paper);color:var(--ink);font:400 .69rem/1.45 var(--sans,Arial,sans-serif);opacity:.88}
-.btn--panda{align-items:center;gap:.65rem}
+.btn--panda{align-items:center;gap:.65rem;background:#d70f64!important;border-color:#d70f64!important;color:#fff!important}
+.btn--panda:hover,.btn--panda:focus-visible{background:#b80c54!important;border-color:#b80c54!important;color:#fff!important}
 .btn--panda .foodpanda-mark{display:block;width:30px;height:30px;flex:0 0 30px;object-fit:contain}
 .btn--panda span{line-height:1.35}
 @media(max-width:600px){.mini-map{border-radius:10px}.mini-map__frame{height:205px}.mini-map figcaption{font-size:.65rem}}
