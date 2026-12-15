@@ -1,0 +1,15 @@
+/* Direction: heritage supper club — warm paper, carved rules, generous editorial type. */
+body.theme-heritage{--paper:#f5ead8;--ink:#31231c;--accent:#8f2f2b;--sun:#d9ae6f;background:var(--paper)}
+.theme-heritage .mast{height:96px;padding-inline:7vw;border-bottom:2px solid #8f2f2b;background:#f5ead8}
+.theme-heritage .identity img{width:64px;height:64px}
+.theme-heritage .hero{min-height:680px;grid-template-columns:.92fr 1.08fr;padding:0;gap:0;background:#ead8bd}
+.theme-heritage .hero-copy{padding:8vw 4vw 7vw 9vw;max-width:760px}
+.theme-heritage .hero h1{font-size:clamp(4rem,7vw,7.8rem);line-height:.9;color:#67211f}
+.theme-heritage .hero-photo{height:100%;min-height:680px;order:2;border:14px solid #ead8bd}
+.theme-heritage .hero-photo img{filter:sepia(.12) saturate(.86)}
+.theme-heritage .ticker{background:#67211f;letter-spacing:.12em;text-transform:uppercase;font:600 .75rem var(--sans)}
+.theme-heritage .intro{background:#f5ead8;padding-inline:10vw}
+.theme-heritage .menu-section{background:#fffaf2;border-block:1px solid #c9ab80}
+.theme-heritage .dish{border-bottom:1px dotted #8f2f2b66}
+.theme-heritage .offer{margin:5vw 8vw;border:1px solid #c9ab80}
+@media(max-width:700px){.theme-heritage .hero{min-height:0;display:flex;flex-direction:column-reverse;padding:1.2rem}.theme-heritage .hero-copy{padding:2rem .6rem}.theme-heritage .hero-photo{min-height:340px;width:100%;border:7px solid #ead8bd}.theme-heritage .hero h1{font-size:clamp(3.2rem,15vw,5rem)}}

@@ -1,0 +1,17 @@
+/* Direction: patisserie journal — blush, delicate rules, layered dessert photography. */
+body.theme-sweet{--paper:#fff8f5;--ink:#442d35;--accent:#b25569;--sun:#e8b79e;background:#fff8f5;color:#442d35}
+.theme-sweet .mast{height:92px;background:#fff8f5;border:0;padding-inline:8vw}
+.theme-sweet .identity img{width:60px;height:60px;border-radius:50%}
+.theme-sweet .hero{min-height:700px;grid-template-columns:1fr 1fr;padding:5vw 8vw;gap:5vw;background:#f7e5e2}
+.theme-sweet .hero-copy{order:1;max-width:600px}
+.theme-sweet .hero-photo{order:2;min-height:540px;border-radius:220px 220px 4px 4px;overflow:hidden;box-shadow:18px 18px 0 #e8b79e}
+.theme-sweet .hero-photo img{min-height:540px}
+.theme-sweet .hero h1{font:400 clamp(3.8rem,7vw,7rem)/.92 Georgia,serif;font-style:italic;color:#863d52}
+.theme-sweet .ticker{background:#b25569;color:#fff8f5;font:500 1rem Georgia,serif;letter-spacing:.12em}
+.theme-sweet .intro{background:#fff8f5;grid-template-columns:.18fr .9fr 1fr;padding-inline:10vw}
+.theme-sweet .intro h2{font:400 clamp(2.4rem,4vw,4.1rem)/1.1 Georgia,serif}
+.theme-sweet .menu-section{background:#f7e5e2}
+.theme-sweet .dish{background:#fff8f5;border:1px solid #e8b79e;padding:20px;border-radius:2px}
+.theme-sweet .offer{background:#863d52;color:#fff8f5;border-radius:100px 4px 100px 4px;overflow:hidden}
+.theme-sweet .gallery{background:#fff8f5}
+@media(max-width:700px){.theme-sweet .hero{display:flex;flex-direction:column-reverse;min-height:0;padding:1.2rem}.theme-sweet .hero-photo,.theme-sweet .hero-photo img{min-height:340px}.theme-sweet .hero-photo{border-radius:180px 180px 4px 4px}.theme-sweet .hero h1{font-size:clamp(3.3rem,14vw,5.2rem)}}

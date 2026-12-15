@@ -1,0 +1,18 @@
+/* Direction: neighborhood pizzeria — Italian-red sign system, tiled menu and oven glow. */
+body.theme-slice{--paper:#fff6e8;--ink:#28221b;--accent:#c63b2d;--sun:#efbd4f;background:#fff6e8;color:#28221b}
+.theme-slice .mast{height:88px;background:#fff6e8;border-bottom:3px solid #c63b2d;padding-inline:5vw}
+.theme-slice .identity b{font:900 1.35rem var(--sans);text-transform:uppercase;letter-spacing:-.06em}
+.theme-slice .hero{min-height:680px;grid-template-columns:1fr 1fr;padding:4vw 6vw;background:#c63b2d;color:#fff6e8;gap:3vw}
+.theme-slice .hero-copy{order:2;padding:3vw}
+.theme-slice .hero-photo{order:1;min-height:520px;border:12px solid #fff6e8;clip-path:polygon(0 4%,96% 0,100% 94%,5% 100%)}
+.theme-slice .hero-photo img{min-height:520px}
+.theme-slice .hero h1{font:900 clamp(3.5rem,7vw,7rem)/.88 var(--sans);text-transform:uppercase;letter-spacing:-.09em}
+.theme-slice .btn{background:#efbd4f;color:#28221b;border-color:#efbd4f}
+.theme-slice .ticker{background:#efbd4f;color:#28221b;text-transform:uppercase;font-size:.72rem;letter-spacing:.16em;font-weight:900}
+.theme-slice .intro{background:#f1dfcb;grid-template-columns:.18fr 1fr .8fr}
+.theme-slice .menu-section{background:#fff6e8}
+.theme-slice .dish{background:#f1dfcb;border:1px solid #c63b2d;padding:20px;border-radius:4px}
+.theme-slice .dish h3{font-weight:800}
+.theme-slice .offer{background:#28221b;color:#fff6e8;border-block:8px solid #efbd4f}
+.theme-slice .gallery{background:#f1dfcb}
+@media(max-width:700px){.theme-slice .hero{display:flex;flex-direction:column-reverse;min-height:0;padding:1rem}.theme-slice .hero-copy{padding:1rem}.theme-slice .hero-photo,.theme-slice .hero-photo img{min-height:320px}.theme-slice .hero h1{font-size:clamp(3.4rem,15vw,5.6rem)}}

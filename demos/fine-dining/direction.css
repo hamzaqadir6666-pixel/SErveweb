@@ -1,0 +1,18 @@
+/* Direction: modern tasting-room — cinematic, quiet, magazine-cover composition. */
+body.theme-noir{--paper:#171613;--ink:#f4efe4;--accent:#c4a66c;--sun:#e8d6ae;background:#171613;color:#f4efe4}
+.theme-noir .mast{height:104px;background:#171613;color:#f4efe4;border-bottom:1px solid #c4a66c66;padding-inline:8vw}
+.theme-noir .identity img{width:62px;height:62px}
+.theme-noir .hero{display:block;min-height:min(820px,88vh);padding:0;position:relative;isolation:isolate}
+.theme-noir .hero-photo{position:absolute;inset:0;min-height:100%;height:100%;z-index:-2;opacity:.68}
+.theme-noir .hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#171613 0%,rgba(23,22,19,.76) 40%,rgba(23,22,19,.12) 100%)}
+.theme-noir .hero-photo img{height:100%;min-height:100%;filter:grayscale(.3) brightness(.72)}
+.theme-noir .hero-copy{padding:14vh 0 8vh 12vw;max-width:760px}
+.theme-noir .hero h1{font:400 clamp(4.5rem,9vw,9.5rem)/.88 Georgia,serif;letter-spacing:-.065em;color:#f4efe4}
+.theme-noir .hero .eyebrow{color:#d4b77e}
+.theme-noir .hero-meta{border-left:1px solid #c4a66c;padding-left:1rem}
+.theme-noir .ticker{background:#c4a66c;color:#171613;text-transform:uppercase;letter-spacing:.2em;font-size:.7rem}
+.theme-noir .intro{background:#201f1b;color:#f4efe4;padding-inline:13vw}
+.theme-noir .menu-section{background:#171613;border-top:1px solid #c4a66c66}
+.theme-noir .dish{border-bottom:1px solid #c4a66c38}
+.theme-noir .offer{background:#25231e;color:#f4efe4}
+@media(max-width:700px){.theme-noir .hero{min-height:700px}.theme-noir .hero-copy{padding:36vh 7vw 5vh}.theme-noir .hero-photo:after{background:linear-gradient(0deg,#171613 0%,rgba(23,22,19,.28) 100%)}.theme-noir .hero h1{font-size:clamp(3.8rem,17vw,6rem)}}

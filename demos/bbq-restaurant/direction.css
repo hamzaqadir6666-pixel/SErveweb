@@ -1,0 +1,18 @@
+/* Direction: live-fire grill — soot-black textures, ember orange, rugged typography. */
+body.theme-ember{--paper:#171512;--ink:#f3e4cf;--accent:#d85a2a;--sun:#e7a14d;background:#171512;color:#f3e4cf}
+.theme-ember .mast{height:84px;background:#171512;color:#f3e4cf;border-bottom:2px solid #d85a2a;padding-inline:5vw}
+.theme-ember .identity b{font:900 1.5rem var(--sans);text-transform:uppercase;letter-spacing:.04em}
+.theme-ember .hero{min-height:740px;display:block;padding:0;position:relative;isolation:isolate;background:#171512}
+.theme-ember .hero-photo{position:absolute;inset:0;min-height:100%;height:100%;z-index:-2;opacity:.62}
+.theme-ember .hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#171512 0%,rgba(23,21,18,.2) 90%)}
+.theme-ember .hero-photo img{height:100%;min-height:100%;filter:contrast(1.12) saturate(.78)}
+.theme-ember .hero-copy{padding:23vh 8vw 7vh;max-width:1000px}
+.theme-ember .hero h1{font:900 clamp(4rem,8vw,8rem)/.88 var(--sans);text-transform:uppercase;letter-spacing:-.08em}
+.theme-ember .hero .eyebrow{color:#f19a53}
+.theme-ember .ticker{background:#d85a2a;color:#171512;text-transform:uppercase;font-weight:900;letter-spacing:.19em}
+.theme-ember .intro{background:#211e19;grid-template-columns:.15fr .9fr 1fr}
+.theme-ember .menu-section{background:#171512;border-top:1px solid #d85a2a}
+.theme-ember .dish{border-bottom:1px solid #d85a2a55}
+.theme-ember .offer{background:#d85a2a;color:#171512}
+.theme-ember .gallery{background:#211e19}
+@media(max-width:700px){.theme-ember .hero{min-height:660px}.theme-ember .hero-copy{padding:28vh 7vw 7vh}.theme-ember .hero h1{font-size:clamp(3.7rem,16vw,6rem)}}

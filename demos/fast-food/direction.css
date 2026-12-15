@@ -1,0 +1,20 @@
+/* Direction: punchy quick-service brand — high-energy blocks and oversized type. */
+body.theme-pop{--paper:#f4f3e8;--ink:#191919;--accent:#fa4d2f;--sun:#d9fa42;background:#f4f3e8;color:#191919}
+.theme-pop .mast{height:78px;background:#d9fa42;border:0;padding-inline:5vw}
+.theme-pop .identity b{font:900 1.6rem/1 var(--sans);text-transform:uppercase;letter-spacing:-.08em}
+.theme-pop .identity img{width:48px;height:48px;border-radius:8px}
+.theme-pop .mast nav{font-weight:800;text-transform:uppercase;font-size:.72rem;letter-spacing:.08em}
+.theme-pop .hero{min-height:620px;padding:4vw 6vw;grid-template-columns:1.1fr .9fr;gap:2vw;background:#fa4d2f;color:#fff;overflow:hidden}
+.theme-pop .hero h1{font:1000 clamp(4rem,8vw,8.8rem)/.78 var(--sans);text-transform:uppercase;letter-spacing:-.1em}
+.theme-pop .hero-photo{min-height:520px;transform:rotate(2deg);border:10px solid #fff;box-shadow:12px 12px 0 #191919}
+.theme-pop .hero-photo img{min-height:520px}
+.theme-pop .btn{background:#d9fa42;border-color:#d9fa42;color:#191919;border-radius:0;text-transform:uppercase}
+.theme-pop .ticker{background:#191919;color:#d9fa42;text-transform:uppercase;font:900 .85rem var(--sans);letter-spacing:.18em}
+.theme-pop .intro{background:#d9fa42;grid-template-columns:.18fr 1.2fr .8fr}
+.theme-pop .intro h2{font:900 clamp(2.6rem,5vw,5rem)/.95 var(--sans);letter-spacing:-.08em}
+.theme-pop .menu-section{background:#f4f3e8}
+.theme-pop .dish{border:2px solid #191919;padding:18px;margin:5px;background:white;box-shadow:4px 4px 0 #191919}
+.theme-pop .dish h3{font:900 1.25rem var(--sans);text-transform:uppercase}
+.theme-pop .offer{background:#d9fa42;color:#191919}
+.theme-pop .gallery{background:#191919;color:#fff}
+@media(max-width:700px){.theme-pop .hero{display:flex;flex-direction:column-reverse;padding:1.2rem;min-height:0}.theme-pop .hero-photo,.theme-pop .hero-photo img{min-height:330px}.theme-pop .hero h1{font-size:clamp(3.4rem,16vw,6rem)}.theme-pop .dish{box-shadow:3px 3px 0 #191919}}

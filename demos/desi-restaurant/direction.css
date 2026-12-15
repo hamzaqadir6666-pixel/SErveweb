@@ -1,0 +1,19 @@
+/* Direction: contemporary desi kitchen — craft-paper menu and courtyard green. */
+body.theme-desi{--paper:#f1ead8;--ink:#252b21;--accent:#2c684b;--sun:#c43c32;background:#f1ead8;color:#252b21}
+.theme-desi .mast{background:#f1ead8;height:86px;border-bottom:1px solid #2c684b;padding-inline:7vw}
+.theme-desi .identity b{font-family:Georgia,serif;font-size:1.45rem}
+.theme-desi .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:6vw 8vw 0;min-height:0;background:#f1ead8}
+.theme-desi .hero-copy{max-width:900px;padding:0 0 3rem}
+.theme-desi .hero h1{font:500 clamp(3.8rem,8vw,8rem)/.92 Georgia,serif;color:#2c684b;max-width:900px}
+.theme-desi .hero-photo{width:100%;height:clamp(300px,45vw,560px);min-height:0;order:2;clip-path:polygon(0 0,100% 7%,100% 100%,0 92%)}
+.theme-desi .hero-photo img{height:100%;min-height:0}
+.theme-desi .ticker{background:#2c684b;color:#f1ead8;text-transform:uppercase;font-size:.72rem;letter-spacing:.17em}
+.theme-desi .intro{background:#e3dbc4;grid-template-columns:.18fr 1fr .8fr}
+.theme-desi .intro h2{font:500 clamp(2.5rem,5vw,4.8rem)/1.04 Georgia,serif}
+.theme-desi .menu-section{background:#f7f2e7;border-top:5px double #2c684b}
+.theme-desi .section-kicker{color:#c43c32}
+.theme-desi .dish{border-bottom:1px dashed #2c684b77}
+.theme-desi .dish h3{font-family:Georgia,serif}
+.theme-desi .offer{background:#2c684b;color:#f1ead8}
+.theme-desi .gallery{background:#e3dbc4}
+@media(max-width:700px){.theme-desi .hero{padding:2rem 1.1rem 0}.theme-desi .hero h1{font-size:clamp(3rem,14vw,5.3rem)}.theme-desi .hero-photo{height:320px;width:calc(100% + 2.2rem);clip-path:polygon(0 0,100% 4%,100% 100%,0 96%)}}
