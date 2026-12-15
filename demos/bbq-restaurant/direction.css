@@ -16,3 +16,11 @@ body.theme-ember{--paper:#171512;--ink:#f3e4cf;--accent:#d85a2a;--sun:#e7a14d;ba
 .theme-ember .offer{background:#d85a2a;color:#171512}
 .theme-ember .gallery{background:#211e19}
 @media(max-width:700px){.theme-ember .hero{min-height:660px}.theme-ember .hero-copy{padding:28vh 7vw 7vh}.theme-ember .hero h1{font-size:clamp(3.7rem,16vw,6rem)}}
+
+/* Keep menu copy readable regardless of the inherited layout palette. */
+.theme-ember .dish,
+.theme-ember .dish h3,
+.theme-ember .dish p,
+.theme-ember .dish__buy b{color:var(--ink)}
+.theme-ember .dish p{opacity:.88}
+.theme-ember .dish small{color:var(--accent)}

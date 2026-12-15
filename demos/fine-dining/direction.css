@@ -16,3 +16,11 @@ body.theme-noir{--paper:#171613;--ink:#f4efe4;--accent:#c4a66c;--sun:#e8d6ae;bac
 .theme-noir .dish{border-bottom:1px solid #c4a66c38}
 .theme-noir .offer{background:#25231e;color:#f4efe4}
 @media(max-width:700px){.theme-noir .hero{min-height:700px}.theme-noir .hero-copy{padding:36vh 7vw 5vh}.theme-noir .hero-photo:after{background:linear-gradient(0deg,#171613 0%,rgba(23,22,19,.28) 100%)}.theme-noir .hero h1{font-size:clamp(3.8rem,17vw,6rem)}}
+
+/* Keep menu copy readable regardless of the inherited layout palette. */
+.theme-noir .dish,
+.theme-noir .dish h3,
+.theme-noir .dish p,
+.theme-noir .dish__buy b{color:var(--ink)}
+.theme-noir .dish p{opacity:.88}
+.theme-noir .dish small{color:var(--accent)}

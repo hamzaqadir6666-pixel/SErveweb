@@ -16,3 +16,11 @@ body.theme-cafe{--paper:#f2f4ed;--ink:#344139;--accent:#647e68;--sun:#dce5d7;bac
 .theme-cafe .offer{background:#647e68;color:#f2f4ed;border-radius:3px}
 .theme-cafe .gallery{background:#e7ece2}
 @media(max-width:700px){.theme-cafe .hero{display:flex;flex-direction:column-reverse;min-height:0;padding:2rem 1.2rem}.theme-cafe .hero-photo,.theme-cafe .hero-photo img{min-height:330px}.theme-cafe .hero h1{font-size:clamp(3.2rem,14vw,5rem)}}
+
+/* Keep menu copy readable regardless of the inherited layout palette. */
+.theme-cafe .dish,
+.theme-cafe .dish h3,
+.theme-cafe .dish p,
+.theme-cafe .dish__buy b{color:var(--ink)}
+.theme-cafe .dish p{opacity:.88}
+.theme-cafe .dish small{color:var(--accent)}
