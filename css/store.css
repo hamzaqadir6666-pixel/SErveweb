@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Store — menu grid, cart drawer, checkout, reservation + inquiry forms
+   Used by restaurant demo sites (front-end demonstration only).
+   ========================================================================== */
+
+/* ---------- menu toolbar ---------- */
+.menu-toolbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:clamp(1.5rem,3vw,2.25rem)}
+.cats{display:flex;gap:.4rem;flex-wrap:wrap}
+.cats button{
+  font-family:var(--font-ui);font-size:.8rem;font-weight:600;letter-spacing:.02em;
+  padding:.55rem 1rem;border-radius:999px;border:1px solid var(--line-strong);color:var(--ink-soft);
+  transition:background .18s,color .18s,border-color .18s;white-space:nowrap;
+}
+.cats button:hover{border-color:var(--ink);color:var(--ink)}
+.cats button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.cart-fab{
+  position:fixed;right:clamp(1rem,3vw,1.75rem);bottom:clamp(1rem,3vw,1.75rem);z-index:55;
+  display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.15rem;border-radius:999px;
+  background:var(--ink);color:var(--bg);font-family:var(--font-ui);font-size:.85rem;font-weight:600;
+  box-shadow:0 12px 28px -10px rgba(0,0,0,.5);transition:transform .2s var(--ease),opacity .2s;
+}
+.cart-fab:hover{transform:translateY(-2px)}
+.cart-fab svg{width:17px;height:17px}
+.cart-fab__count{background:var(--accent);color:var(--accent-ink);font-size:.7rem;min-width:19px;height:19px;border-radius:999px;display:grid;place-items:center;padding:0 .3rem}
+
+/* ---------- product cards ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:clamp(1rem,2.2vw,1.6rem)}
+.dish{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;
+  display:flex;flex-direction:column;transition:border-color .2s,box-shadow .25s,transform .25s var(--ease);
+}
+.dish:hover{border-color:var(--line-strong);box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.dish__media{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--surface-2)}
+.dish__media img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.dish:hover .dish__media img{transform:scale(1.05)}
+.dish__tag{position:absolute;top:.7rem;left:.7rem;background:var(--surface);color:var(--ink);font-family:var(--font-ui);font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.3rem .55rem;border-radius:2px}
+.dish__tag--accent{background:var(--accent);color:var(--accent-ink)}
+.dish__body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.dish__head{display:flex;align-items:baseline;justify-content:space-between;gap:.75rem}
+.dish__name{font-family:var(--font-display);font-size:1.12rem;line-height:1.25;color:var(--ink)}
+.dish__price{font-family:var(--font-ui);font-size:.95rem;font-weight:700;color:var(--ink);white-space:nowrap}
+.dish__desc{font-size:.86rem;line-height:1.6;color:var(--ink-soft);flex:1}
+.dish__foot{display:flex;align-items:center;gap:.5rem;margin-top:.5rem}
+.dish__diet{display:flex;gap:.5rem;font-family:var(--font-ui);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute)}
+.dish .btn{margin-left:auto;padding:.55rem .95rem;font-size:.8rem;width:auto}
+
+/* menu list style (no images) */
+.dish--row{flex-direction:row;align-items:stretch;border-radius:0;border:0;border-bottom:1px solid var(--line);background:transparent}
+.dish--row:hover{transform:none;box-shadow:none;background:transparent}
+.dish--row .dish__body{padding:1.1rem 0;flex-direction:row;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.dish--row .dish__main{flex:1;min-width:200px}
+.dish--row .dish__desc{flex:none}
+
+/* ---------- cart drawer ---------- */
+.cart-overlay{position:fixed;inset:0;background:rgba(18,15,12,.5);z-index:90;opacity:0;pointer-events:none;transition:opacity .3s}
+.cart-overlay.is-open{opacity:1;pointer-events:auto}
+.cart{
+  position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);z-index:95;
+  display:flex;flex-direction:column;transform:translateX(100%);transition:transform .35s var(--ease);
+  box-shadow:-20px 0 60px -30px rgba(0,0,0,.6);
+}
+.cart.is-open{transform:none}
+.cart__head{display:flex;align-items:center;justify-content:space-between;padding:1.15rem 1.25rem;border-bottom:1px solid var(--line)}
+.cart__title{font-family:var(--font-display);font-size:1.25rem}
+.cart__close{width:38px;height:38px;border:1px solid var(--line-strong);border-radius:50%;display:grid;place-items:center;font-size:1.15rem;line-height:1}
+.cart__close:hover{background:var(--surface-2)}
+.cart__items{flex:1;overflow-y:auto;padding:.5rem 1.25rem}
+.cart__empty{text-align:center;padding:3rem 1rem;color:var(--ink-mute);font-family:var(--font-ui);font-size:.9rem}
+.cart__empty svg{width:38px;height:38px;margin:0 auto 1rem;color:var(--line-strong)}
+.cart-item{display:grid;grid-template-columns:64px 1fr auto;gap:.85rem;padding:1rem 0;border-bottom:1px solid var(--line);align-items:center}
+.cart-item__img{width:64px;height:64px;object-fit:cover;border-radius:var(--radius)}
+.cart-item__name{font-family:var(--font-ui);font-size:.88rem;font-weight:600;line-height:1.35}
+.cart-item__meta{font-size:.76rem;color:var(--ink-mute);margin-top:.2rem;font-family:var(--font-ui)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:999px;overflow:hidden;margin-top:.45rem}
+.qty button{width:28px;height:28px;display:grid;place-items:center;font-size:.95rem;line-height:1;color:var(--ink-soft);transition:background .15s,color .15s}
+.qty button:hover{background:var(--surface-2);color:var(--ink)}
+.qty span{min-width:26px;text-align:center;font-family:var(--font-ui);font-size:.82rem;font-weight:600}
+.cart-item__end{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:.35rem}
+.cart-item__price{font-family:var(--font-ui);font-size:.88rem;font-weight:700}
+.cart-item__rm{font-family:var(--font-ui);font-size:.72rem;color:var(--ink-mute);text-decoration:underline;text-underline-offset:2px}
+.cart-item__rm:hover{color:#b3261e}
+.cart__foot{border-top:1px solid var(--line);padding:1.1rem 1.25rem 1.4rem;background:var(--surface)}
+.cart__row{display:flex;justify-content:space-between;font-family:var(--font-ui);font-size:.86rem;color:var(--ink-soft);margin-bottom:.45rem}
+.cart__row--total{font-size:1.05rem;font-weight:700;color:var(--ink);margin:.7rem 0 1rem;padding-top:.7rem;border-top:1px solid var(--line)}
+.cart__demo{font-size:.72rem;color:var(--ink-mute);font-family:var(--font-ui);line-height:1.5;margin-top:.75rem;display:flex;gap:.4rem}
+.cart__demo svg{width:14px;height:14px;flex:0 0 auto;margin-top:.15rem}
+
+/* ---------- checkout / reservation panels ---------- */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:clamp(1.25rem,3vw,2rem)}
+.panel--pad-lg{padding:clamp(1.5rem,4vw,2.75rem)}
+.total-box{background:var(--surface-2);border-radius:var(--radius);padding:1rem 1.15rem;font-family:var(--font-ui);font-size:.88rem}
+.total-box div{display:flex;justify-content:space-between;padding:.28rem 0}
+.total-box .t{font-weight:700;font-size:1rem;border-top:1px solid var(--line-strong);margin-top:.4rem;padding-top:.55rem}
+.demo-strip{display:flex;gap:.6rem;align-items:flex-start;background:var(--accent-soft);color:var(--ink);border-left:3px solid var(--accent);padding:.8rem 1rem;border-radius:0 var(--radius) var(--radius) 0;font-family:var(--font-ui);font-size:.78rem;line-height:1.55}
+.demo-strip svg{width:16px;height:16px;flex:0 0 auto;margin-top:.1rem;color:var(--accent)}
+.pay-note{display:flex;align-items:center;gap:.5rem;font-family:var(--font-ui);font-size:.76rem;color:var(--ink-mute)}
+.pay-note svg{width:14px;height:14px}
+.success-card{text-align:center;padding:clamp(1.5rem,4vw,2.5rem)}
+.success-card__icon{width:56px;height:56px;border-radius:50%;background:#eef6ec;color:#2f6b25;display:grid;place-items:center;margin:0 auto 1.1rem}
+.success-card__icon svg{width:26px;height:26px}
+.success-card h3{margin-bottom:.6rem}
+.success-card p{max-width:44ch;margin-inline:auto}
+.success-card .btn{margin-top:1.35rem;width:auto}
+
+/* ---------- reservation ---------- */
+.reserve{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.reserve__media{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:var(--radius-lg)}
+.reserve__media img{width:100%;height:100%;object-fit:cover}
+.reserve__card{background:var(--surface);border:1px solid var(--line);padding:clamp(1.25rem,3vw,2.25rem);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)}
+.reserve__form{margin-top:1.5rem;display:grid;gap:1rem}
+
+/* ---------- gallery ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem}
+.gallery a{position:relative;overflow:hidden;border-radius:var(--radius);background:var(--surface-2);display:block}
+.gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:1;transition:transform .6s var(--ease)}
+.gallery a:hover img{transform:scale(1.05)}
+.gallery a::after{content:"";position:absolute;inset:0;background:rgba(20,16,12,0);transition:background .3s}
+.gallery a:hover::after{background:rgba(20,16,12,.12)}
+.gallery__wide{grid-column:span 2}
+.gallery__wide img{aspect-ratio:2/1}
+.lightbox{position:fixed;inset:0;background:rgba(12,10,8,.92);z-index:120;display:none;place-items:center;padding:clamp(1rem,4vw,3rem)}
+.lightbox.is-open{display:grid}
+.lightbox img{max-width:100%;max-height:88vh;width:auto;border-radius:var(--radius);object-fit:contain}
+.lightbox__close{position:absolute;top:1.25rem;right:1.25rem;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);color:#fff;display:grid;place-items:center;font-size:1.4rem;line-height:1}
+.lightbox__cap{position:absolute;bottom:1.5rem;left:0;right:0;text-align:center;color:rgba(255,255,255,.7);font-family:var(--font-ui);font-size:.8rem}
+
+@media (max-width:860px){
+  .reserve{grid-template-columns:1fr}
+  .reserve__media{aspect-ratio:16/10}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:540px){
+  .menu-grid{grid-template-columns:1fr}
+  .cart{width:100%}
+  .cart-fab{left:clamp(1rem,3vw,1.75rem);justify-content:center}
+  .cats{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.35rem;-webkit-overflow-scrolling:touch;width:100%}
+  .cats::-webkit-scrollbar{display:none}
+}

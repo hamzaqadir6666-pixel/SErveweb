@@ -1,0 +1,67 @@
+{
+  "slug": "desi-restaurant",
+  "name": "Subh-e-Desi",
+  "tag": "Nashta se raat tak",
+  "cat": "Modern desi kitchen",
+  "city": "Rawalpindi",
+  "area": "Saddar",
+  "hero": "demo-desi.jpg",
+  "detail": "demo-pakistani-table.jpg",
+  "theme": "desi",
+  "mark": "س",
+  "headline": "Desi, from the first paratha.",
+  "sub": "The breakfast you grew up with, the karahi you crave and everything in between.",
+  "about": "Subh-e-Desi brings the flavours of home to the neighbourhood: fresh tandoor, slow-simmered classics and breakfast that starts early.",
+  "hours": "Daily · 7:00 am – 11:00 pm",
+  "deals": "Nashta for two · halwa puri, chana, chai · Rs. 950",
+  "menu": [
+    [
+      "Nashta",
+      "Halwa Puri Nashta",
+      "Two puris, chana masala, halwa and achar.",
+      "650"
+    ],
+    [
+      "Nashta",
+      "Aloo Paratha",
+      "Tawa-crisp paratha, raita and pickle.",
+      "380"
+    ],
+    [
+      "Nashta",
+      "Anda Paratha Roll",
+      "Flaky paratha, spiced egg and chutney.",
+      "420"
+    ],
+    [
+      "Slow-cooked",
+      "Chicken Karahi",
+      "Tomato, ginger, green chilli, made to order.",
+      "1,550"
+    ],
+    [
+      "Slow-cooked",
+      "Beef Nihari",
+      "Overnight slow-cooked, garnish your way.",
+      "1,350"
+    ],
+    [
+      "Rice & classics",
+      "Chicken Biryani",
+      "Aromatic basmati, house masala and raita.",
+      "620"
+    ],
+    [
+      "Rice & classics",
+      "Beef Pulao",
+      "Yakhni-cooked rice, tender beef, raita.",
+      "780"
+    ],
+    [
+      "From the tandoor",
+      "Chapli Kebabs (2)",
+      "Peshawari-style beef, crisp and aromatic.",
+      "680"
+    ]
+  ]
+}

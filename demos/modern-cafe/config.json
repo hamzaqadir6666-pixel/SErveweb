@@ -1,0 +1,67 @@
+{
+  "slug": "modern-cafe",
+  "name": "Olive & Oat",
+  "tag": "Coffee · kitchen · calm",
+  "cat": "Neighbourhood cafe",
+  "city": "Islamabad",
+  "area": "F-6 Super Market",
+  "hero": "demo-cafe.jpg",
+  "detail": "demo-bakery.jpg",
+  "theme": "cafe",
+  "mark": "O&O",
+  "headline": "A slower kind of morning.",
+  "sub": "Good coffee, warm bread and a little more time for yourself. Find your corner at Olive & Oat.",
+  "about": "Your neighbourhood pause. We source our beans with care, bake through the morning and cook a short seasonal menu all day.",
+  "hours": "Daily · 8:00 am – 10:30 pm",
+  "deals": "Coffee & croissant before 11 am · Rs. 650",
+  "menu": [
+    [
+      "Coffee bar",
+      "Cappuccino",
+      "Double espresso, silky milk and cocoa dust.",
+      "540"
+    ],
+    [
+      "Coffee bar",
+      "Flat White",
+      "A smooth double shot with microfoam.",
+      "520"
+    ],
+    [
+      "Coffee bar",
+      "Iced Spanish Latte",
+      "Espresso, milk and a hint of sweetness.",
+      "620"
+    ],
+    [
+      "Breakfast",
+      "Farmhouse Eggs & Toast",
+      "Two eggs, sourdough and house greens.",
+      "850"
+    ],
+    [
+      "From the kitchen",
+      "Chicken Pesto Sandwich",
+      "Grilled chicken, basil pesto and rocket.",
+      "990"
+    ],
+    [
+      "From the kitchen",
+      "Creamy Mushroom Pasta",
+      "Penne, mushrooms and parmesan.",
+      "1,150"
+    ],
+    [
+      "Something sweet",
+      "Almond Croissant",
+      "Laminated in-house, baked each morning.",
+      "480"
+    ],
+    [
+      "Something sweet",
+      "Lotus Cheesecake",
+      "Creamy baked cheesecake, caramel biscuit.",
+      "720"
+    ]
+  ]
+}

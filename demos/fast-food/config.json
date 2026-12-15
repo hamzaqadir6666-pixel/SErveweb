@@ -1,0 +1,67 @@
+{
+  "slug": "fast-food",
+  "name": "Dash Diner",
+  "tag": "Good food. Full speed.",
+  "cat": "Fast food · all-day",
+  "city": "Islamabad",
+  "area": "F-7 Markaz",
+  "hero": "demo-fast-food.jpg",
+  "detail": "demo-burger.jpg",
+  "theme": "pop",
+  "mark": "D!",
+  "headline": "Big flavour. No waiting around.",
+  "sub": "Crispy chicken, loaded fries and cold drinks. Your all-day cravings, sorted.",
+  "about": "Dash Diner keeps things simple: fresh batches, bold sauces and combos built for sharing (or not).",
+  "hours": "Every day · 11:00 am – 1:00 am",
+  "deals": "Dash Duo · 2 crispy burgers + fries + 2 drinks · Rs. 1,799",
+  "menu": [
+    [
+      "Combos",
+      "Dash Duo",
+      "Two crispy chicken burgers, fries and two drinks.",
+      "1,799"
+    ],
+    [
+      "Burgers",
+      "Crispy Chicken Stack",
+      "Crunchy fillet, slaw and signature mayo.",
+      "799"
+    ],
+    [
+      "Burgers",
+      "Grilled Chicken Club",
+      "Char-grilled chicken, lettuce and pepper sauce.",
+      "849"
+    ],
+    [
+      "Sides",
+      "Loaded Masala Fries",
+      "Crisp fries, house spice and garlic dip.",
+      "450"
+    ],
+    [
+      "Chicken",
+      "Crunch Box (4 pcs)",
+      "Four pieces of seasoned crispy chicken.",
+      "1,150"
+    ],
+    [
+      "Wraps",
+      "Zinger Roll",
+      "Crispy chicken, pickles and creamy sauce.",
+      "599"
+    ],
+    [
+      "Sandwiches",
+      "Smoky Club Sandwich",
+      "Grilled chicken, egg and toasted sourdough.",
+      "750"
+    ],
+    [
+      "Drinks",
+      "Mango Shake",
+      "Real mango blended fresh.",
+      "420"
+    ]
+  ]
+}

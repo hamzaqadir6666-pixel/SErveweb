@@ -1,0 +1,67 @@
+{
+  "slug": "burger-restaurant",
+  "name": "Bun & Barrel",
+  "tag": "Smash burgers · Rawalpindi",
+  "cat": "Burger house",
+  "city": "Rawalpindi",
+  "area": "Bahria Town Phase 4",
+  "hero": "demo-burger.jpg",
+  "detail": "demo-fast-food.jpg",
+  "theme": "smash",
+  "mark": "B/B",
+  "headline": "A proper smash. Every single time.",
+  "sub": "Crisp-edged patties, soft buns and sauces we make in-house. Meet your new favourite burger.",
+  "about": "We press each patty to order on a hot iron, stack it with proper cheese and never skip the napkin. That’s the Bun & Barrel promise.",
+  "hours": "Daily · 12:00 pm – 12:00 am",
+  "deals": "The Double Trouble · double smash + loaded fries · Rs. 1,699",
+  "menu": [
+    [
+      "Smash burgers",
+      "The Double Trouble",
+      "Two crisp-edged beef patties, American cheese and barrel sauce.",
+      "1,250"
+    ],
+    [
+      "Smash burgers",
+      "Classic Single Smash",
+      "Beef, cheddar, pickles, onions and house sauce.",
+      "850"
+    ],
+    [
+      "Chicken burgers",
+      "Hot Honey Bird",
+      "Crispy chicken, hot honey and cool slaw.",
+      "950"
+    ],
+    [
+      "Chicken burgers",
+      "Charcoal Chicken",
+      "Grilled chicken, smoked cheese and pepper mayo.",
+      "899"
+    ],
+    [
+      "Loaded fries",
+      "Barrel Fries",
+      "Beef bits, cheese sauce and scallions.",
+      "650"
+    ],
+    [
+      "Sides",
+      "Crispy Onion Rings",
+      "Thick-cut, golden and served with ranch.",
+      "420"
+    ],
+    [
+      "Combos",
+      "Burger + Fries Combo",
+      "Any classic burger with fries and a drink.",
+      "1,199"
+    ],
+    [
+      "Sauces",
+      "Barrel House Sauce",
+      "Smoky, tangy and made here.",
+      "120"
+    ]
+  ]
+}

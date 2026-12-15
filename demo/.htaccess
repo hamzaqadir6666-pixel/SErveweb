@@ -1,0 +1,3 @@
+# Demo folder: ensure each demo has its own index and tidy 404s back to ServeWeb
+DirectoryIndex index.html
+ErrorDocument 404 /404.html

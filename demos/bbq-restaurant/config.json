@@ -1,0 +1,67 @@
+{
+  "slug": "bbq-restaurant",
+  "name": "Angaar Social",
+  "tag": "Live fire · Multan",
+  "cat": "BBQ & grill",
+  "city": "Multan",
+  "area": "Bosan Road",
+  "hero": "demo-bbq.jpg",
+  "detail": "demo-pakistani-table.jpg",
+  "theme": "ember",
+  "mark": "A",
+  "headline": "Fire, smoke, and a seat at the table.",
+  "sub": "Charcoal-grilled classics, a little slow smoke and plenty of room to gather.",
+  "about": "Angaar brings the open-fire tradition to the city. Meats are marinated in our own spice blends and grilled over glowing charcoal.",
+  "hours": "Daily · 5:00 pm – 12:00 am",
+  "deals": "Angaar Family Platter · serves four · Rs. 6,499",
+  "menu": [
+    [
+      "From the grill",
+      "Chicken Tikka",
+      "Classic red tikka, charred over live coal.",
+      "780"
+    ],
+    [
+      "From the grill",
+      "Malai Boti",
+      "Cream-marinated chicken, soft and smoky.",
+      "950"
+    ],
+    [
+      "From the grill",
+      "Seekh Kebabs (4)",
+      "Beef seekh with mint chutney and onion.",
+      "1,150"
+    ],
+    [
+      "Platters",
+      "Angaar Grand Platter",
+      "Tikka, malai boti, seekh and chicken boti.",
+      "2,950"
+    ],
+    [
+      "From the grill",
+      "Whole Tandoori Chicken",
+      "House-marinated, charcoal-roasted.",
+      "1,850"
+    ],
+    [
+      "From the grill",
+      "Grilled River Fish",
+      "Lemon, ajwain and a bright herb chutney.",
+      "1,850"
+    ],
+    [
+      "Sides",
+      "Tandoori Roti & Naan",
+      "Fresh from the clay oven.",
+      "100"
+    ],
+    [
+      "Deals",
+      "BBQ Feast for Four",
+      "Mixed grill, naan, raita and salad.",
+      "6,499"
+    ]
+  ]
+}

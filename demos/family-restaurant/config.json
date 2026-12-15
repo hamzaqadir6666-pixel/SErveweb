@@ -1,0 +1,67 @@
+{
+  "slug": "family-restaurant",
+  "name": "Baithak Family Kitchen",
+  "tag": "Sit together. Eat together.",
+  "cat": "Family restaurant",
+  "city": "Karachi",
+  "area": "Clifton Block 4",
+  "hero": "demo-family.jpg",
+  "detail": "demo-pakistani-table.jpg",
+  "theme": "sunny",
+  "mark": "B",
+  "headline": "There’s always room for one more.",
+  "sub": "Pakistani favourites, comfort classics and a kids’ menu made for the whole family.",
+  "about": "At Baithak, every meal is a little get-together. Bring the family, bring your appetite, and let us take care of the table.",
+  "hours": "Daily · 12:00 pm – 11:30 pm",
+  "deals": "Family table for four · starter + mains + dessert · Rs. 4,999",
+  "menu": [
+    [
+      "Pakistani favourites",
+      "Chicken Handi",
+      "Creamy handi, served with fresh naan.",
+      "1,750"
+    ],
+    [
+      "Pakistani favourites",
+      "Chicken Biryani",
+      "Fragrant basmati, raita on the side.",
+      "650"
+    ],
+    [
+      "Continental",
+      "Grilled Chicken Platter",
+      "Herb chicken, mash and seasonal vegetables.",
+      "1,450"
+    ],
+    [
+      "Chinese kitchen",
+      "Chicken Chow Mein",
+      "Wok-tossed noodles, vegetables and chicken.",
+      "1,150"
+    ],
+    [
+      "For little ones",
+      "Mini Chicken Burger",
+      "Juicy slider, fries and a juice box.",
+      "650"
+    ],
+    [
+      "To share",
+      "Baithak Family Platter",
+      "Mixed grill, rice, naan and three dips.",
+      "3,950"
+    ],
+    [
+      "Desserts",
+      "Brownie & Ice Cream",
+      "Warm chocolate brownie, vanilla scoop.",
+      "550"
+    ],
+    [
+      "Drinks",
+      "Fresh Lime",
+      "Sweet, salted or sparkling.",
+      "320"
+    ]
+  ]
+}

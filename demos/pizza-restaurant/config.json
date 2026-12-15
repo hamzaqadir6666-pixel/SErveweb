@@ -1,0 +1,67 @@
+{
+  "slug": "pizza-restaurant",
+  "name": "Crust & Kadhai",
+  "tag": "Wood-fired pizza · Faisalabad",
+  "cat": "Pizzeria",
+  "city": "Faisalabad",
+  "area": "Kohinoor City",
+  "hero": "demo-pizza.jpg",
+  "detail": "demo-fast-food.jpg",
+  "theme": "slice",
+  "mark": "C&K",
+  "headline": "A little fire makes everything better.",
+  "sub": "Hand-stretched dough, bubbling cheese and bold flavours inspired by the city we call home.",
+  "about": "Our dough rests for 48 hours. Our sauce is simmered every morning. And every pizza leaves the oven with a little char and a lot of love.",
+  "hours": "Daily · 12:00 pm – 12:00 am",
+  "deals": "Family Night · 2 large pizzas + garlic bread · Rs. 3,499",
+  "menu": [
+    [
+      "House pizzas",
+      "Faisalabad Fajita",
+      "Chicken fajita, peppers, olives and mozzarella.",
+      "1,650"
+    ],
+    [
+      "House pizzas",
+      "Crust Special",
+      "Smoky chicken, jalapeño, onion and house drizzle.",
+      "1,750"
+    ],
+    [
+      "Classics",
+      "Classic Margherita",
+      "Tomato, mozzarella and garden basil.",
+      "1,250"
+    ],
+    [
+      "Classics",
+      "Pepperoni-style Beef",
+      "Beef pepperoni, mozzarella and oregano.",
+      "1,750"
+    ],
+    [
+      "Cheese lovers",
+      "Four Cheese Melt",
+      "Mozzarella, cheddar, parmesan and cream cheese.",
+      "1,850"
+    ],
+    [
+      "Sides",
+      "Garlic Knots",
+      "Oven-baked knots with garlic butter.",
+      "420"
+    ],
+    [
+      "Sides",
+      "Chicken Wings (6)",
+      "Smoky or hot, with ranch dip.",
+      "850"
+    ],
+    [
+      "Drinks",
+      "Mint Lemonade",
+      "Fresh mint, lemon and a little sparkle.",
+      "350"
+    ]
+  ]
+}

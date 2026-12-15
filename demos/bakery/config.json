@@ -1,0 +1,67 @@
+{
+  "slug": "bakery",
+  "name": "Meethi Raat",
+  "tag": "Bakes for every celebration",
+  "cat": "Bakery & dessert atelier",
+  "city": "Lahore",
+  "area": "DHA Phase 5",
+  "hero": "demo-bakery.jpg",
+  "detail": "demo-cafe.jpg",
+  "theme": "sweet",
+  "mark": "م",
+  "headline": "Made slowly. Shared gladly.",
+  "sub": "Small-batch cakes, buttery pastries and little reasons to celebrate, every day.",
+  "about": "The good things take time. Our cakes are layered by hand, our dough rests overnight, and every custom order is made just for you.",
+  "hours": "Tue – Sun · 10:00 am – 10:00 pm",
+  "deals": "Dessert box · 6 signature bites · Rs. 1,450",
+  "menu": [
+    [
+      "Signature cakes",
+      "Chocolate Fudge Slice",
+      "Dark chocolate ganache, tender crumb.",
+      "520"
+    ],
+    [
+      "Signature cakes",
+      "Pistachio Rose Cake",
+      "Rose cream, pistachio sponge, light as air.",
+      "590"
+    ],
+    [
+      "Fresh from the oven",
+      "Butter Croissant",
+      "Flaky, golden layers, baked this morning.",
+      "380"
+    ],
+    [
+      "Fresh from the oven",
+      "Classic Glazed Donut",
+      "Soft brioche, vanilla glaze.",
+      "280"
+    ],
+    [
+      "Little treats",
+      "Fudge Brownie",
+      "Walnut-studded, deeply chocolatey.",
+      "320"
+    ],
+    [
+      "Little treats",
+      "Vanilla Bean Cupcake",
+      "Whipped buttercream and real vanilla.",
+      "350"
+    ],
+    [
+      "Cookies & more",
+      "Chunky Choc Chip Cookie",
+      "Crisp edges, soft centre.",
+      "260"
+    ],
+    [
+      "Made to order",
+      "Custom Celebration Cake",
+      "Bespoke design; request a quote on WhatsApp.",
+      "3,500"
+    ]
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "fine-dining",
+  "name": "Mehr Mahal",
+  "tag": "A new expression of the table",
+  "cat": "Contemporary fine dining",
+  "city": "Lahore",
+  "area": "Gulberg III",
+  "hero": "demo-fine-dining.jpg",
+  "detail": "demo-bakery.jpg",
+  "theme": "noir",
+  "mark": "M",
+  "headline": "An evening, composed.",
+  "sub": "A contemporary Pakistani table shaped by season, craft and the pleasure of taking your time.",
+  "about": "At Mehr Mahal, familiar ingredients find a thoughtful new form. A considered tasting menu and warm, attentive service make room for a memorable evening.",
+  "hours": "Tue – Sun · 6:30 pm – 11:00 pm · Reservation recommended",
+  "deals": "Chef’s tasting menu for two · Rs. 8,900",
+  "menu": [
+    [
+      "From the kitchen",
+      "Charred Lamb Raan",
+      "Tender lamb, saffron jus and smoked aubergine.",
+      "3,850"
+    ],
+    [
+      "From the kitchen",
+      "Butter-Poached Prawns",
+      "Citrus, brown butter and crisp herbs.",
+      "2,950"
+    ],
+    [
+      "House signatures",
+      "Saffron Chicken Supreme",
+      "Free-range chicken, yakhni rice and almond.",
+      "2,450"
+    ],
+    [
+      "House signatures",
+      "Wild Mushroom Pilaf",
+      "Seasonal mushrooms, aged basmati, truffle oil.",
+      "1,850"
+    ],
+    [
+      "To begin",
+      "Smoked Tomato Shorba",
+      "Silky tomato broth with a gentle chilli warmth.",
+      "780"
+    ],
+    [
+      "To finish",
+      "Rose & Pistachio Kulfi",
+      "House-set kulfi with rose petals.",
+      "650"
+    ],
+    [
+      "To finish",
+      "Dark Chocolate Torte",
+      "Bittersweet chocolate, cardamom cream.",
+      "890"
+    ],
+    [
+      "From the cellar",
+      "House Nimbu Spritz",
+      "Fresh lime, mint and sparkling water.",
+      "580"
+    ]
+  ]
+}

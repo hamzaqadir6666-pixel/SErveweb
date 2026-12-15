@@ -1,0 +1,67 @@
+{
+  "slug": "traditional-restaurant",
+  "name": "Dastarkhwan House",
+  "tag": "A table full of home",
+  "cat": "Pakistani dining",
+  "city": "Karachi",
+  "area": "Gulshan-e-Iqbal",
+  "hero": "demo-pakistani-table.jpg",
+  "detail": "demo-desi.jpg",
+  "theme": "heritage",
+  "mark": "✦",
+  "headline": "The warmth of a Karachi dastarkhwan.",
+  "sub": "Slow-cooked favourites, fresh tandoor and the kind of karahi that brings everyone to the table.",
+  "about": "From the first tarka to the last cup of chai, our kitchen celebrates the generous flavours of Pakistan. Made fresh, served with heart.",
+  "hours": "Daily · 12:00 pm – 11:30 pm",
+  "deals": "Family Karahi Feast · serves four · Rs. 5,499",
+  "menu": [
+    [
+      "Karahi & Handi",
+      "Chicken Karahi",
+      "Tomato, ginger and green chilli, finished in the karahi.",
+      "1,699"
+    ],
+    [
+      "Karahi & Handi",
+      "Mutton Karahi",
+      "Slow-cooked mutton, crushed coriander and ginger.",
+      "2,899"
+    ],
+    [
+      "Karahi & Handi",
+      "Chicken Handi",
+      "Creamy handi with black pepper and kasuri methi.",
+      "1,899"
+    ],
+    [
+      "Desi Classics",
+      "Beef Nihari",
+      "Overnight-simmered, with ginger and lemon.",
+      "1,499"
+    ],
+    [
+      "Desi Classics",
+      "Chicken Biryani",
+      "Fragrant basmati, house masala and raita.",
+      "699"
+    ],
+    [
+      "From the Grill",
+      "Seekh Kebabs",
+      "Charcoal-grilled beef seekh with mint chutney.",
+      "899"
+    ],
+    [
+      "From the Tandoor",
+      "Fresh Tandoori Naan",
+      "Hand-stretched and baked to order.",
+      "120"
+    ],
+    [
+      "Meetha",
+      "Gulab Jamun",
+      "Warm, slow-soaked traditional sweets.",
+      "350"
+    ]
+  ]
+}

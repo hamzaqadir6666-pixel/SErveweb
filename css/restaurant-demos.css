@@ -1,0 +1,61 @@
+/* Restaurant portfolio cards: static browser-captured site screenshots. */
+.restaurant-demo-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(14px,2vw,22px);
+}
+.restaurant-demo-card{
+  display:flex;
+  min-width:0;
+  flex-direction:column;
+  overflow:hidden;
+  background:#faf8f2;
+  color:#17231d;
+  border:1px solid rgba(255,255,255,.12);
+  text-decoration:none;
+  transition:transform .24s ease,box-shadow .24s ease;
+}
+.restaurant-demo-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 14px 34px #0003;
+}
+.restaurant-demo-card>.website-preview{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16/10;
+  object-fit:cover;
+  object-position:top center;
+  transition:transform .5s ease;
+}
+.restaurant-demo-card:hover>.website-preview{transform:scale(1.025)}
+.restaurant-demo-card__copy{
+  display:grid;
+  gap:6px;
+  padding:15px;
+}
+.restaurant-demo-card__copy small{
+  color:#7b553d;
+  font-size:.65rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.restaurant-demo-card__copy b{
+  font-family:var(--font-display,Georgia,serif);
+  font-size:1.08rem;
+}
+.restaurant-demo-card__copy>span{font-size:.8rem;opacity:.76}
+.restaurant-demo-card__copy i{
+  margin-top:5px;
+  color:#145b42;
+  font-size:.76rem;
+  font-style:normal;
+  font-weight:700;
+}
+@media(max-width:900px){
+  .restaurant-demo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  .restaurant-demo-grid{grid-template-columns:1fr;gap:14px}
+  .restaurant-demo-card__copy{padding:13px}
+}
