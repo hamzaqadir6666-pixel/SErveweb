@@ -1,11 +1,8 @@
-/* Shared area-level map and delivery-platform icon used by all fictional restaurant demos. */
-.mini-map{position:relative;isolation:isolate;width:min(100%,560px);margin:1.25rem 0 1rem;overflow:hidden;border:1px solid color-mix(in srgb,var(--ink),transparent 78%);border-radius:14px;background:#e9eee4;box-shadow:0 10px 28px rgba(20,22,18,.1)}
-.mini-map__art{display:block;width:100%;height:clamp(150px,23vw,205px);object-fit:cover}
-.mini-map__badge{position:absolute;top:.7rem;left:.7rem;padding:.42rem .65rem;border-radius:99px;background:rgba(255,255,255,.94);color:#30352f;font:700 .63rem/1.2 var(--sans,Arial,sans-serif);letter-spacing:.08em;text-transform:uppercase;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.mini-map__place{position:absolute;left:.7rem;bottom:.7rem;display:grid;gap:.15rem;padding:.58rem .75rem;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:rgba(25,27,24,.88);color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.16)}
-.mini-map__place b{font:700 .76rem/1.25 var(--sans,Arial,sans-serif)}
-.mini-map__place small{font:400 .66rem/1.3 var(--sans,Arial,sans-serif);opacity:.82}
+/* Real area-level map embeds and Foodpanda brand icon, shared by all restaurant demos. */
+.mini-map{position:relative;width:min(100%,560px);margin:1.25rem 0 1rem;overflow:hidden;border:1px solid color-mix(in srgb,var(--ink),transparent 78%);border-radius:14px;background:#e9eee4;box-shadow:0 10px 28px rgba(20,22,18,.1)}
+.mini-map__frame{display:block;width:100%;height:clamp(190px,27vw,250px);border:0;background:#e9eee4}
+.mini-map figcaption{padding:.65rem .8rem;background:var(--paper);color:var(--ink);font:400 .69rem/1.45 var(--sans,Arial,sans-serif);opacity:.88}
 .btn--panda{align-items:center;gap:.65rem}
-.btn--panda .foodpanda-mark{display:block;width:30px;height:30px;flex:0 0 30px;border-radius:50%}
+.btn--panda .foodpanda-mark{display:block;width:30px;height:30px;flex:0 0 30px;object-fit:contain}
 .btn--panda span{line-height:1.35}
-@media(max-width:600px){.mini-map{border-radius:10px}.mini-map__art{height:160px}.mini-map__badge{font-size:.57rem}.mini-map__place b{font-size:.7rem}}
+@media(max-width:600px){.mini-map{border-radius:10px}.mini-map__frame{height:205px}.mini-map figcaption{font-size:.65rem}}
