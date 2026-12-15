@@ -25,3 +25,10 @@ body.theme-desi{--paper:#f1ead8;--ink:#252b21;--accent:#2c684b;--sun:#c43c32;bac
 .theme-desi .dish__buy b{color:var(--ink)}
 .theme-desi .dish p{opacity:.88}
 .theme-desi .dish small{color:var(--accent)}
+
+/* Explicit hero copy color overrides legacy photo-overlay defaults. */
+.theme-desi .hero-copy,
+.theme-desi .hero-copy h1,
+.theme-desi .hero-copy > p:not(.eyebrow),
+.theme-desi .hero-meta{color:var(--ink)}
+.theme-desi .hero-copy .eyebrow{color:var(--accent)}

@@ -26,3 +26,10 @@ body.theme-pop{--paper:#f4f3e8;--ink:#191919;--accent:#fa4d2f;--sun:#d9fa42;back
 .theme-pop .dish__buy b{color:var(--ink)}
 .theme-pop .dish p{opacity:.88}
 .theme-pop .dish small{color:var(--accent)}
+
+/* Explicit hero copy color overrides legacy photo-overlay defaults. */
+.theme-pop .hero-copy,
+.theme-pop .hero-copy h1,
+.theme-pop .hero-copy > p:not(.eyebrow),
+.theme-pop .hero-meta{color:var(--ink)}
+.theme-pop .hero-copy .eyebrow{color:var(--accent)}

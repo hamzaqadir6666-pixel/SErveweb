@@ -23,3 +23,10 @@ body.theme-sunny{--paper:#fff8e8;--ink:#3e3022;--accent:#d97735;--sun:#f3c765;ba
 .theme-sunny .dish__buy b{color:var(--ink)}
 .theme-sunny .dish p{opacity:.88}
 .theme-sunny .dish small{color:var(--accent)}
+
+/* Explicit hero copy color overrides legacy photo-overlay defaults. */
+.theme-sunny .hero-copy,
+.theme-sunny .hero-copy h1,
+.theme-sunny .hero-copy > p:not(.eyebrow),
+.theme-sunny .hero-meta{color:var(--ink)}
+.theme-sunny .hero-copy .eyebrow{color:var(--accent)}

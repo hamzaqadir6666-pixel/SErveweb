@@ -24,3 +24,10 @@ body.theme-noir{--paper:#171613;--ink:#f4efe4;--accent:#c4a66c;--sun:#e8d6ae;bac
 .theme-noir .dish__buy b{color:var(--ink)}
 .theme-noir .dish p{opacity:.88}
 .theme-noir .dish small{color:var(--accent)}
+
+/* Explicit hero copy color overrides legacy photo-overlay defaults. */
+.theme-noir .hero-copy,
+.theme-noir .hero-copy h1,
+.theme-noir .hero-copy > p:not(.eyebrow),
+.theme-noir .hero-meta{color:var(--ink)}
+.theme-noir .hero-copy .eyebrow{color:var(--accent)}

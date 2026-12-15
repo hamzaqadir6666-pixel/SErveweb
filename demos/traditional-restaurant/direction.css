@@ -21,3 +21,10 @@ body.theme-heritage{--paper:#f5ead8;--ink:#31231c;--accent:#8f2f2b;--sun:#d9ae6f
 .theme-heritage .dish__buy b{color:var(--ink)}
 .theme-heritage .dish p{opacity:.88}
 .theme-heritage .dish small{color:var(--accent)}
+
+/* Explicit hero copy color overrides legacy photo-overlay defaults. */
+.theme-heritage .hero-copy,
+.theme-heritage .hero-copy h1,
+.theme-heritage .hero-copy > p:not(.eyebrow),
+.theme-heritage .hero-meta{color:var(--ink)}
+.theme-heritage .hero-copy .eyebrow{color:var(--accent)}

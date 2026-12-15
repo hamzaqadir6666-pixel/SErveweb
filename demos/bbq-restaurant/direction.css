@@ -24,3 +24,10 @@ body.theme-ember{--paper:#171512;--ink:#f3e4cf;--accent:#d85a2a;--sun:#e7a14d;ba
 .theme-ember .dish__buy b{color:var(--ink)}
 .theme-ember .dish p{opacity:.88}
 .theme-ember .dish small{color:var(--accent)}
+
+/* Explicit hero copy color overrides legacy photo-overlay defaults. */
+.theme-ember .hero-copy,
+.theme-ember .hero-copy h1,
+.theme-ember .hero-copy > p:not(.eyebrow),
+.theme-ember .hero-meta{color:var(--ink)}
+.theme-ember .hero-copy .eyebrow{color:var(--accent)}
