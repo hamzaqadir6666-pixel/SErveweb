@@ -1,21 +1,127 @@
 {
   "redirects": [
-    { "source": "/industries", "destination": "/demos", "permanent": true },
-    { "source": "/industries.html", "destination": "/demos", "permanent": true },
-    { "source": "/services-cleaning", "destination": "/", "permanent": true },
-    { "source": "/services-detailing", "destination": "/", "permanent": true },
-    { "source": "/services-roofing", "destination": "/", "permanent": true },
-    { "source": "/services-plumbing", "destination": "/", "permanent": true },
-    { "source": "/services-auto-repair", "destination": "/", "permanent": true },
-    { "source": "/demo/cleaning", "destination": "/", "permanent": true },
-    { "source": "/demo/cleaning/:path*", "destination": "/", "permanent": true },
-    { "source": "/demo/detailing", "destination": "/", "permanent": true },
-    { "source": "/demo/detailing/:path*", "destination": "/", "permanent": true },
-    { "source": "/demo/roofing", "destination": "/", "permanent": true },
-    { "source": "/demo/roofing/:path*", "destination": "/", "permanent": true },
-    { "source": "/demo/plumbing", "destination": "/", "permanent": true },
-    { "source": "/demo/plumbing/:path*", "destination": "/", "permanent": true },
-    { "source": "/demo/auto-repair", "destination": "/", "permanent": true },
-    { "source": "/demo/auto-repair/:path*", "destination": "/", "permanent": true }
+    {
+      "source": "/industries",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/industries.html",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/services-cleaning",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services-detailing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services-roofing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services-plumbing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services-auto-repair",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/cleaning",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/cleaning/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/detailing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/detailing/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/roofing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/roofing/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/plumbing",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/plumbing/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/auto-repair",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/demo/auto-repair/:path*",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/pricing",
+      "destination": "/pricing.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms.html"
+    },
+    {
+      "source": "/thank-you",
+      "destination": "/thank-you.html"
+    },
+    {
+      "source": "/demos",
+      "destination": "/demos.html"
+    }
   ]
 }
