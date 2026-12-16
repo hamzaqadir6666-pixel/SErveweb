@@ -84,6 +84,66 @@
       "source": "/demo/auto-repair/:path*",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/demo/bella-tavola",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/bella-tavola/:path*",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/coast-crust",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/coast-crust/:path*",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/morning-theory",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/morning-theory/:path*",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/smash-district",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/smash-district/:path*",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/tokyo-bowl",
+      "destination": "/demos",
+      "permanent": true
+    },
+    {
+      "source": "/demo/tokyo-bowl/:path*",
+      "destination": "/demos",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
     }
   ],
   "rewrites": [
