@@ -30,3 +30,17 @@ body.theme-sunny{--paper:#fff8e8;--ink:#3e3022;--accent:#d97735;--sun:#f3c765;ba
 .theme-sunny .hero-copy > p:not(.eyebrow),
 .theme-sunny .hero-meta{color:var(--ink)}
 .theme-sunny .hero-copy .eyebrow{color:var(--accent)}
+
+/* Phone headline guard: the desktop display faces had a large minimum size that
+   squeezed long words into one-letter lines on narrow screens. */
+@media (max-width: 480px) {
+  .hero-copy { width: 100%; max-width: 100%; min-width: 0; }
+  .hero h1 {
+    font-size: clamp(2.35rem, 10vw, 3.25rem) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.035em !important;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}

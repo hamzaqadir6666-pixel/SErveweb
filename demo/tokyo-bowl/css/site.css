@@ -173,7 +173,8 @@ h1 em,h2 em{font-style:normal;color:var(--accent)}
 
 @media (max-width:1000px){
   .hero__grid,.phil__grid,.split-block,.story-split,.res-grid,.contact-grid{grid-template-columns:minmax(0,1fr)}
-  .hero__seal{left:auto;right:1rem;bottom:1rem}
+  .hero__seal{left:auto;right:1rem;bottom:1rem;writing-mode:horizontal-tb;text-orientation:mixed;
+    font-size:.5rem;letter-spacing:.05em;line-height:1.25}
   .visit__grid{grid-template-columns:1fr 1fr}
   .menu-block{grid-template-columns:minmax(0,1fr);gap:1rem}
   .phil__grid{gap:2rem}

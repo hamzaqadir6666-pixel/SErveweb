@@ -31,3 +31,17 @@ body.theme-cafe{--paper:#f2f4ed;--ink:#344139;--accent:#647e68;--sun:#dce5d7;bac
 .theme-cafe .hero-copy > p:not(.eyebrow),
 .theme-cafe .hero-meta{color:var(--ink)}
 .theme-cafe .hero-copy .eyebrow{color:var(--accent)}
+
+/* Phone headline guard: the desktop display faces had a large minimum size that
+   squeezed long words into one-letter lines on narrow screens. */
+@media (max-width: 480px) {
+  .hero-copy { width: 100%; max-width: 100%; min-width: 0; }
+  .hero h1 {
+    font-size: clamp(2.35rem, 10vw, 3.25rem) !important;
+    line-height: 1.02 !important;
+    letter-spacing: -.035em !important;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+}
