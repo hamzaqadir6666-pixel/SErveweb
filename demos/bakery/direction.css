@@ -13,6 +13,7 @@ body.theme-sweet{--paper:#fff8f5;--ink:#442d35;--accent:#b25569;--sun:#e8b79e;ba
 .theme-sweet .menu-section{background:#f7e5e2}
 .theme-sweet .dish{background:#fff8f5;border:1px solid #e8b79e;padding:20px;border-radius:2px}
 .theme-sweet .offer{background:#863d52;color:#fff8f5;border-radius:100px 4px 100px 4px;overflow:hidden}
+.theme-sweet .offer .eyebrow{color:#fff8f5}
 .theme-sweet .gallery{background:#fff8f5}
 @media(max-width:700px){.theme-sweet .hero{display:flex;flex-direction:column-reverse;min-height:0;padding:1.2rem}.theme-sweet .hero-photo,.theme-sweet .hero-photo img{min-height:340px}.theme-sweet .hero-photo{border-radius:180px 180px 4px 4px}.theme-sweet .hero h1{font-size:clamp(3.3rem,14vw,5.2rem)}}
 

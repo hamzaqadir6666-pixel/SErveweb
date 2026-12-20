@@ -4,6 +4,7 @@ body.theme-slice{--paper:#fff6e8;--ink:#28221b;--accent:#c63b2d;--sun:#efbd4f;ba
 .theme-slice .identity b{font:900 1.35rem var(--sans);text-transform:uppercase;letter-spacing:-.06em}
 .theme-slice .hero{min-height:680px;grid-template-columns:1fr 1fr;padding:4vw 6vw;background:#c63b2d;color:#fff6e8;gap:3vw}
 .theme-slice .hero-copy{order:2;padding:3vw}
+.theme-slice .photo-note{color:var(--ink)}
 .theme-slice .hero-photo{order:1;min-height:520px;border:12px solid #fff6e8;clip-path:polygon(0 4%,96% 0,100% 94%,5% 100%)}
 .theme-slice .hero-photo img{min-height:520px}
 .theme-slice .hero h1{font:900 clamp(3.5rem,7vw,7rem)/.88 var(--sans);text-transform:uppercase;letter-spacing:-.09em}

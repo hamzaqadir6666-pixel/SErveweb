@@ -9,12 +9,13 @@ body.theme-smash{--paper:#f5ead0;--ink:#251f19;--accent:#c94122;--sun:#f6bd3d;ba
 .theme-smash .hero-photo img{min-height:520px}
 .theme-smash .ticker{background:#c94122;color:#fff4dc;text-transform:uppercase;font-weight:900;letter-spacing:.16em}
 .theme-smash .intro{background:#fff8e8;grid-template-columns:.18fr 1fr .8fr}
-.theme-smash .menu-section{background:#f5ead0}
+.theme-smash .menu-section{background:#f5ead0;color:var(--ink)}
 .theme-smash .menu-grid{gap:12px}
 .theme-smash .dish{background:#fff8e8;border:2px solid #251f19;padding:20px;box-shadow:5px 5px 0 #f6bd3d}
 .theme-smash .dish h3{font:900 1.3rem var(--sans);text-transform:uppercase}
 .theme-smash .offer{background:#251f19;color:#fff4dc;border:8px solid #f6bd3d}
 .theme-smash .gallery{background:#c94122;color:#fff4dc}
+.theme-smash .gallery .eyebrow{color:#fff4dc}
 @media(max-width:700px){
   .theme-smash .hero{display:flex;flex-direction:column;padding:1.2rem;min-height:0;gap:0;overflow:hidden}
   .theme-smash .hero-photo{position:relative;inset:auto;order:1;width:100%;height:auto;aspect-ratio:3/2;min-height:0;transform:none;margin:0;border:8px solid #251f19}
