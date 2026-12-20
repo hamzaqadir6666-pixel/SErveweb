@@ -27,6 +27,30 @@
   .ticker { justify-content: flex-start; }
 }
 
+/* Fast-food mobile review: keep the ticker and masthead controls inside the viewport. */
+@media (max-width: 700px) {
+  .ticker {
+    justify-content: center;
+    flex-wrap: wrap;
+    white-space: normal;
+    overflow: visible;
+    text-align: center;
+    line-height: 1.35;
+    padding-inline: 6vw;
+  }
+  .mast { min-width: 0; }
+  .identity { flex: 1 1 auto; }
+  .identity > span { min-width: 0; }
+  .identity b { white-space: nowrap; }
+  .nav-toggle { flex: 0 0 40px; width: 40px; }
+  .layout-3 .intro h2 {
+    font-size: clamp(1.75rem, 7.6vw, 2.4rem);
+    line-height: .98;
+    letter-spacing: -.055em;
+    text-wrap: pretty;
+  }
+}
+
 /* Mobile usability refinements after reviewing each restaurant sample layout. */
 @media (max-width: 700px) {
   .filters { -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }

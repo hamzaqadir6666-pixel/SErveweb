@@ -36,6 +36,16 @@ body.theme-pop{--paper:#f4f3e8;--ink:#191919;--accent:#fa4d2f;--sun:#d9fa42;back
 
 /* Phone headline guard: the desktop display faces had a large minimum size that
    squeezed long words into one-letter lines on narrow screens. */
+@media (max-width: 700px) {
+  /* The punchy desktop headline needs a smaller scale on phones. */
+  .theme-pop.layout-3 .intro h2 {
+    font-size: clamp(1.75rem, 7.6vw, 2.4rem);
+    line-height: .98;
+    letter-spacing: -.055em;
+    text-wrap: pretty;
+  }
+}
+
 @media (max-width: 480px) {
   .hero-copy { width: 100%; max-width: 100%; min-width: 0; }
   .hero h1 {
