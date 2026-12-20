@@ -1,4 +1,5 @@
 /* Direction: contemporary desi kitchen — craft-paper menu and courtyard green. */
+html{overflow-x:clip}
 body.theme-desi{--paper:#f1ead8;--ink:#252b21;--accent:#2c684b;--sun:#c43c32;background:#f1ead8;color:#252b21}
 .theme-desi .mast{background:#f1ead8;height:86px;border-bottom:1px solid #2c684b;padding-inline:7vw}
 .theme-desi .identity b{font-family:Georgia,serif;font-size:1.45rem}
@@ -16,7 +17,7 @@ body.theme-desi{--paper:#f1ead8;--ink:#252b21;--accent:#2c684b;--sun:#c43c32;bac
 .theme-desi .dish h3{font-family:Georgia,serif}
 .theme-desi .offer{background:#2c684b;color:#f1ead8}
 .theme-desi .gallery{background:#e3dbc4}
-@media(max-width:700px){.theme-desi .hero{padding:2rem 1.1rem 0}.theme-desi .hero h1{font-size:clamp(3rem,14vw,5.3rem)}.theme-desi .hero-photo{height:320px;width:calc(100% + 2.2rem);clip-path:polygon(0 0,100% 4%,100% 100%,0 96%)}}
+@media(max-width:700px){.theme-desi .hero{padding:2rem 1.1rem 0}.theme-desi .hero h1{font-size:clamp(3rem,14vw,5.3rem)}.theme-desi .hero-photo{height:320px;width:calc(100% + 2.2rem);max-width:100vw;clip-path:polygon(0 0,100% 4%,100% 100%,0 96%)}}
 
 /* Keep menu copy readable regardless of the inherited layout palette. */
 .theme-desi .dish,
