@@ -268,6 +268,9 @@ h4{font-size:1.02rem;letter-spacing:-.012em;font-weight:600}
 /* brand mark: the logo art is drawn on a light tile, so give it a matching tile */
 .brand__mark{background:#fff;border:1px solid var(--line);box-shadow:none;border-radius:8px}
 .site-footer .brand__mark{background:#fff;border-color:rgba(255,255,255,.14)}
+
+/* Main pages include an unused lightbox placeholder; keep it hidden until opened. */
+.lightbox[aria-hidden="true"]{display:none}
 /* ---------- menu-open state ----------
    The WhatsApp/email buttons are fixed at z-index 950, the menu panel at 900,
    so the buttons used to sit on top of the menu's own CTAs. Hide them while
