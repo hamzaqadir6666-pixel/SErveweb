@@ -10,8 +10,29 @@ class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=str(ROOT), **kwargs)
 
+    def do_GET(self):
+        if urlsplit(self.path).path in ("/demos", "/demos/"):
+            query = urlsplit(self.path).query
+            self.send_response(301)
+            self.send_header("Location", "/samples" + ("?" + query if query else ""))
+            self.end_headers()
+            return
+        return super().do_GET()
+
+    def do_HEAD(self):
+        if urlsplit(self.path).path in ("/demos", "/demos/"):
+            query = urlsplit(self.path).query
+            self.send_response(301)
+            self.send_header("Location", "/samples" + ("?" + query if query else ""))
+            self.end_headers()
+            return
+        return super().do_HEAD()
+
     def translate_path(self, path):
-        raw = unquote(urlsplit(path).path).lstrip("/")
+        route = urlsplit(path).path
+        if route in ("/samples", "/samples/"):
+            return str(ROOT / "demos.html")
+        raw = unquote(route).lstrip("/")
         candidate = (ROOT / raw).resolve()
         if not candidate.is_relative_to(ROOT):
             return str(ROOT / "404.html")

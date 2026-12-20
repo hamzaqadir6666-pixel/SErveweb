@@ -39,7 +39,6 @@
     var closeBtn = $('.mobile-nav__close', panel);
     function open() {
       panel.classList.add('is-open');
-      panel.setAttribute('aria-hidden', 'false');
       burger.setAttribute('aria-expanded', 'true');
       document.body.style.overflow = 'hidden';
       /* hide the floating WhatsApp/email buttons while the menu is open */
@@ -49,35 +48,35 @@
       var first = panel.querySelector('a');
       if (first) first.focus({ preventScroll: true });
     }
-    function close(restoreFocus) {
+    function close() {
       panel.classList.remove('is-open');
-      panel.setAttribute('aria-hidden', 'true');
       burger.setAttribute('aria-expanded', 'false');
       document.body.style.overflow = '';
       document.body.classList.remove('is-menu-open');
       var fabs = document.querySelectorAll('.wa-fab, .mail-fab');
       Array.prototype.forEach.call(fabs, function (b) { b.removeAttribute('tabindex'); });
-      if (restoreFocus !== false) burger.focus({ preventScroll: true });
+      burger.focus({ preventScroll: true });
     }
     burger.addEventListener('click', function () {
       if (panel.classList.contains('is-open')) close(); else open();
     });
     if (closeBtn) closeBtn.addEventListener('click', close);
     $$('a', panel).forEach(function (a) {
-      a.addEventListener('click', function () { close(); });
+      a.addEventListener('click', function () {
+        panel.classList.remove('is-open');
+        document.body.style.overflow = '';
+        document.body.classList.remove('is-menu-open');
+      });
     });
     document.addEventListener('keydown', function (e) {
-      if (!panel.classList.contains('is-open')) return;
-      if (e.key === 'Escape') { close(); return; }
-      if (e.key !== 'Tab') return;
-      var focusable = $$('a[href],button:not([disabled])', panel);
-      if (!focusable.length) return;
-      var first = focusable[0], last = focusable[focusable.length - 1];
-      if (e.shiftKey && (document.activeElement === first || !panel.contains(document.activeElement))) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && (document.activeElement === last || !panel.contains(document.activeElement))) { e.preventDefault(); first.focus(); }
+      if (e.key === 'Escape' && panel.classList.contains('is-open')) close();
     });
     window.addEventListener('resize', function () {
-      if (window.innerWidth > 900 && panel.classList.contains('is-open')) close(false);
+      if (window.innerWidth > 900 && panel.classList.contains('is-open')) {
+        panel.classList.remove('is-open');
+        document.body.style.overflow = '';
+        document.body.classList.remove('is-menu-open');
+      }
     });
   }
 

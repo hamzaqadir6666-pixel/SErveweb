@@ -6,13 +6,16 @@ DirectoryIndex index.html index.php
   RewriteEngine On
   RewriteBase /
 
-  # /demos  -> /demos.html   (only if no such file or directory exists)
+  RewriteRule ^demos/?$ /samples [R=301,L]
+  RewriteRule ^samples/?$ /demos.html [L]
+
+  # /samples is the new portfolio landing route; keep the old /demos URL as a redirect.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.*)$ $1.html [L]
 
-  # /demos/  ->  /demos   (avoid a 404 if someone adds a trailing slash)
+  # Keep nested /demos/<slug>/ sample sites available.
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_URI} /$
   RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}index.html !-f
