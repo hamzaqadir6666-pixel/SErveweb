@@ -14,6 +14,7 @@ body.theme-ember{--paper:#171512;--ink:#f3e4cf;--accent:#d85a2a;--sun:#e7a14d;ba
 .theme-ember .menu-section{background:#171512;border-top:1px solid #d85a2a}
 .theme-ember .dish{border-bottom:1px solid #d85a2a55}
 .theme-ember .offer{background:#d85a2a;color:#171512}
+.theme-ember .offer .eyebrow{color:#171512}
 .theme-ember .gallery{background:#211e19}
 @media(max-width:700px){.theme-ember .hero{min-height:660px}.theme-ember .hero-copy{left:6vw;right:6vw;width:auto;max-width:none;padding:28vh 0 7vh}.theme-ember .hero h1{font-size:clamp(3.7rem,16vw,6rem)}}
 
