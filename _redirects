@@ -1,8 +1,7 @@
-# Canonical portfolio route on Cloudflare Pages: serve the portfolio HTML without changing the URL.
-/samples /demos.html 200
+# Normalize the trailing slash before applying the internal portfolio rewrite.
 /samples/ /samples 301
+/samples /demos.html 200
 
-# Keep the legacy portfolio URLs working on static hosts as well.
-/demos /samples 301
+# Keep legacy portfolio paths working.
 /demos/ /samples 301
-/demos.html /samples 301
+/demos /samples 301
