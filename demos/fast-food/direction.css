@@ -32,7 +32,7 @@ body.theme-pop{--paper:#f4f3e8;--ink:#191919;--accent:#fa4d2f;--sun:#d9fa42;back
 .theme-pop .hero-copy,
 .theme-pop .hero-copy h1,
 .theme-pop .hero-copy > p:not(.eyebrow),
-.theme-pop .hero-meta{color:var(--ink)}
+.theme-pop .hero-meta{color:#fff}
 .theme-pop .hero-copy .eyebrow{color:var(--accent)}
 
 /* Phone headline guard: the desktop display faces had a large minimum size that
@@ -75,7 +75,8 @@ body.theme-pop{--paper:#f4f3e8;--ink:#191919;--accent:#fa4d2f;--sun:#d9fa42;back
     max-width: 100%;
     margin: 0;
     padding: 2rem 6vw 2.4rem;
-    color: var(--ink);
+    background: #191919;
+    color: #fff;
   }
 
   /* The punchy desktop headline needs a smaller scale on phones. */

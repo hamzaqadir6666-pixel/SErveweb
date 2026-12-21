@@ -15,8 +15,8 @@ def esc(value):
 
 
 def preview(slug, name, css_class='website-preview'):
-    image = f'/images/previews/{slug}.jpg?v=full-redesign-2-20261215'
-    return f'<img class="{css_class}" src="{image}" alt="Screenshot preview of the {esc(name)} restaurant website" loading="lazy" width="1440" height="900">'
+    image = f'/images/previews/{slug}.jpg?v=sample-thumb-refresh-20261221'
+    return f'<img class="{css_class}" src="{image}" alt="Screenshot preview of the {esc(html.unescape(str(name)))} restaurant website" loading="lazy" width="1440" height="900">'
 
 # Original ServeWeb portfolio shell and card styling, now showing actual site screenshots.
 page = ROOT / 'demos.html'
