@@ -31,7 +31,7 @@ class Handler(SimpleHTTPRequestHandler):
     def translate_path(self, path):
         route = urlsplit(path).path
         if route in ("/samples", "/samples/"):
-            return str(ROOT / "demos.html")
+            return str(ROOT / "samples.html")
         raw = unquote(route).lstrip("/")
         candidate = (ROOT / raw).resolve()
         if not candidate.is_relative_to(ROOT):

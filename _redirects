@@ -1,7 +1,7 @@
-# Normalize the trailing slash before applying the internal portfolio rewrite.
+# Normalize the optional trailing slash; /samples is backed by samples.html.
 /samples/ /samples 301
-/samples /demos.html 200
 
-# Keep legacy portfolio paths working.
+# Keep legacy portfolio URLs working without routing back from /samples.
 /demos/ /samples 301
 /demos /samples 301
+/demos.html /samples 301

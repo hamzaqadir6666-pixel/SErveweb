@@ -41,6 +41,10 @@ for d in items:
 main = f'''<main id="main"><section class="page-hero page-hero--pf"><div class="wrap"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><span aria-current="page">Portfolio</span></nav><div class="pf-head"><div><p class="eyebrow" style="margin-top:1.1rem" data-reveal="fade">10 Pakistani restaurant demos</p><h1 data-split="3" data-reveal="fade" style="margin-top:.9rem">Explore the actual websites.</h1></div><p class="lead" data-reveal style="--d:180ms">Each thumbnail is a static screenshot of its restaurant website—not a live preview or generic food photo. Open any demo to explore the full menu and interactions.</p></div><div class="pf-facts" data-reveal="fade"><div><b>10</b><span>Complete websites</span></div><div><b>10</b><span>Distinct identities</span></div><div><b>PKR</b><span>Menu pricing</span></div><div><b>100%</b><span>Fictional concepts</span></div></div></div></section><section class="section"><div class="wrap"><div class="pf-grid">{''.join(cards)}</div></div></section></main>'''
 page.write_text(s[:start] + main + s[end:])
 
+# Cloudflare Pages serves extensionless routes from matching HTML files; keep the
+# canonical /samples endpoint as a physical static page as well as a host rewrite.
+(ROOT / 'samples.html').write_text(page.read_text())
+
 # Homepage showcase uses the same static actual-site screenshots.
 page = ROOT / 'index.html'
 s = page.read_text()
