@@ -1,0 +1,8 @@
+# Canonical portfolio route on Cloudflare Pages: serve the portfolio HTML without changing the URL.
+/samples /demos.html 200
+/samples/ /samples 301
+
+# Keep the legacy portfolio URLs working on static hosts as well.
+/demos /samples 301
+/demos/ /samples 301
+/demos.html /samples 301
